@@ -4,9 +4,16 @@
 
 ## 快速初始化
 
+在新机器上一行命令克隆并完成初始化：
+
 ```bash
-~/.devenv/install.sh
-exec zsh
+git clone https://github.com/maguowei/.devenv.git ~/.devenv && ~/.devenv/install.sh && exec zsh
+```
+
+若仓库已存在于 `~/.devenv`，可直接执行：
+
+```bash
+~/.devenv/install.sh && exec zsh
 ```
 
 升级工具、插件并重建补全脚本：
