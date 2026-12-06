@@ -1,0 +1,29 @@
+[tools]
+# 基础运行时与包管理器
+go = "latest"
+node = "latest"
+python = "latest"
+uv = "latest"
+pnpm = "latest"
+
+# Shell 与交互增强
+starship = "latest"
+fzf = "latest"
+zoxide = "latest"
+"github:atuinsh/atuin" = "latest"
+direnv = "latest"
+
+# 现代 CLI 核心工具
+eza = "latest"
+bat = "latest"
+fd = "latest"
+ripgrep = "latest"
+# 0.19.0 起上游停止发布 macOS x86_64 预编译包，锁定 0.18.2 以兼容 Intel Mac 与 Linux
+delta = "0.18.2"
+jq = "latest"
+gh = "latest"
+
+# AI CLI 工具
+claude-code = "latest"
+antigravity-cli = "latest"
+pi = "latest"

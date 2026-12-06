@@ -1,0 +1,5 @@
+# Starship 配置（macOS / Linux 通用）
+
+# macOS 上 swift --version 走 xcrun 冷启动较慢，易触发 command_timeout 警告，直接禁用
+[swift]
+disabled = true
